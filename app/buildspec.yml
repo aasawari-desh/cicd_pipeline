@@ -14,8 +14,8 @@ phases:
             - echo "we will run some tests"
     post_build:
         commands:
-            - echo "we are in the post build phase"
-            - echo "we are in the post build phase"
+            - echo "we are in the post build phase1"
+            - echo "we are in the post build phase1"
 
 # artifacts/files : Required sequence.
 # Represents the locations that contain the build output artifacts in the build environment. Contains a sequence of separate location paths where CodeBuild can find build output artifacts.
